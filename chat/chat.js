@@ -1,13 +1,14 @@
 const firebaseConfig = {
-  apiKey: "SUA_CHAVE_FIREBASE",
-  authDomain: "SEU_PROJETO.firebaseapp.com",
-  projectId: "SEU_PROJETO",
-  storageBucket: "SEU_PROJETO.firebasestorage.app",
-  messagingSenderId: "SEU_IDENTIFICADOR",
-  appId: "SEU_APP_ID"
+   apiKey: "AIzaSyBhbrJZ4agEeOb7Xs_GKqWsMl-_qBtpRs0",
+  authDomain: "luminachat-7b8c2.firebaseapp.com",
+  projectId: "luminachat-7b8c2",
+  storageBucket: "luminachat-7b8c2.firebasestorage.app",
+  messagingSenderId: "818798231577",
+  appId: "1:818798231577:web:d1c335907bac8155fc2a88",
+  measurementId: "G-2ETSMB26MN"
 };
 
-const chaveRecaptcha = "SUA_CHAVE_DE_SITE_RECAPTCHA";
+const chaveRecaptcha = "6LcV1EIuAAAAAPMYiiIL33SvMcITULaV0-h0QpSV";
 
 let conversa;
 let carregado = false;
